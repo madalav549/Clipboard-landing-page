@@ -1,0 +1,483 @@
+/*Setup*/
+
+@font-face{
+    font-family: "Bai Jamjuree";
+    src: url(./fonts/Bai_Jamjuree/BaiJamjuree-Regular.ttf) format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face{
+    font-family: "Bai Jamjuree";
+    src: url(./fonts/Bai_Jamjuree/BaiJamjuree-SemiBold.ttf) format("truetype");
+    font-weight: 600;
+    font-style: normal;
+}
+
+:root{
+    --green-500: hsl(171, 66%, 44%);
+    --Blue-100: hsl(233, 100%, 69%);
+    --Gray-700: hsl(210, 10%, 33%);
+    --Gray-500: hsl(201, 11%, 66%);
+    --border-radius: 2rem;
+    --transition: all 0.3s ease;
+    --font-weight-1: 400;
+    --font-weight-2: 600;
+    --font-family: "Bai Jamjuree";
+    --bg-mobile: url("./images/bg-header-mobile.png");
+    --bg-desktop: url("./images/bg-header-desktop.png");
+}
+
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+
+html{
+    font-size: 18px;
+}
+
+/*Mobile design*/
+body{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--font-family);
+    background-image: var(--bg-mobile);
+    background-repeat: no-repeat;
+}
+
+main{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+section{
+    width: 90%;
+}
+
+.box-1{
+    text-align: center;
+}
+
+.box-1 img{
+    width: 30%;
+    margin-top: 5rem;
+    margin-bottom: 2rem;
+}
+
+.box-1 h1{
+    font-size: 1.9rem;
+    font-weight: var(--font-weight-2);
+    color: var(--Gray-700)
+}
+
+.box-1 p{
+    color: var(--Gray-500);
+    margin-top: 1rem;
+    width: 100%;
+    font-size: 0.97rem;
+    line-height: 1.3;
+    font-weight: var(--font-weight-1);
+}
+
+.button-container{
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.button-container button{
+    height: 3rem;
+    font-size: var(--font-weight-2);
+    width: 100%;
+    border-radius: var(--border-radius);
+    color: white;
+}
+
+.button-1{
+    background-color: var(--green-500);
+}
+
+.button-2{
+    background-color: var(--Blue-100);
+}
+
+.box-2{
+    text-align: center;
+}
+
+.box-2 h2{
+    color: var(--Gray-700);
+    font-weight: var(--font-weight-2);
+    margin-top: 7rem;
+    margin-bottom: 1rem;
+}
+
+.box-2 p{
+    color: var(--Gray-500);
+    font-weight: var(--font-weight-1);
+    line-height: 1.5;
+}
+
+.box-2 img{
+    width: 90%;
+    margin-bottom: 2.5rem;
+    margin-top: 3rem;
+}
+
+.features-box strong{
+    color: var(--Gray-700);
+    font-size: 1.3rem;
+    font-weight: var(--font-weight-2);
+    margin-bottom: 0.7rem;
+    display: block;
+}
+
+.features-box p{
+    color: var(--Gray-500);
+    font-weight: var(--font-weight-1);
+}
+
+.features-box > div{
+    margin-bottom: 3rem;
+}
+
+.box-3{
+    text-align: center;
+}
+
+.box-3 h2{
+    color: var(--Gray-700);
+    font-weight: var(--font-weight-2);
+    margin-top: 5rem;
+    margin-bottom: 1rem;
+}
+
+.box-3 p{
+    color: var(--Gray-500);
+    font-weight: var(--font-weight-1);
+    margin-bottom: 3rem;
+}
+
+.box-3 img{
+    width: 100%;
+}
+
+.box-4{
+    text-align: center;
+}
+
+.box-4 h2{
+    margin-top: 5rem;
+    color: var(--Gray-700);
+    font-weight: var(--font-weight-2);
+    margin-bottom: 0.5rem;
+}
+
+.box-4 p{
+    color: var(--Gray-500);
+    font-weight: var(--font-weight-1)
+}
+
+.tool-box{
+    margin-top: 3.7rem;
+}
+
+.tool-box div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.tool-box img{
+    width: 15%;
+    margin-bottom: 2rem;
+    margin-top: 2rem;
+}
+
+.tool-box strong{
+    color: var(--Gray-700);
+    font-weight: var(--font-weight-2);
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+.tool-box p{
+    color: var(--Gray-500);
+    font-weight: var(--font-weight-1);
+    line-height: 1.3;
+    font-size: 0.98rem;
+}
+
+.logo-box{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    width: 100%;
+}
+
+.logo-box img{
+    width: 35%;
+}
+
+.logo-box img:first-of-type{
+    margin-top: 5rem;
+}
+
+.box-5{
+    text-align: center;
+    margin-top: 5rem;
+    margin-bottom: 10rem;
+}
+
+.box-5 h2{
+    width: 98%;
+    color: var(--Gray-700);
+    font-weight: var(--font-weight-2);
+    margin: 1rem auto;
+}
+
+.box-5 p{
+    color: var(--Gray-500);
+    font-weight: var(--font-weight-1);
+    font-size: 0.98rem;
+    line-height: 1.5;
+}
+
+footer{
+    background-color: rgba(128, 128, 128, 0.164);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+footer > img{
+    width: 15%;
+    margin: 2rem auto;
+}
+
+.links-box{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.links-box a{
+    text-decoration: none;
+    color: var(--Gray-700);
+    font-weight: var(--font-weight-2);
+}
+
+.contact-icons-box{
+    display: flex;
+    flex-direction: row;
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+    justify-content: space-between;
+    width: 55%;
+}
+
+.contact-icons-box img{
+    width: 1.5rem;
+}
+
+/*Desktop design*/
+
+@media all and (min-width: 1024px){
+    
+    body{
+        background-image: var(--bg-desktop);
+    }
+
+    section{
+        width: 100%;
+    }
+
+    .box-1 img{
+        width: 7%;
+    }
+
+    .box-1 h1{
+        font-size: 2rem;
+    }
+
+    .box-1 p{
+        width: 45%;
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 1rem;
+    }
+
+    .button-container{
+        flex-direction: row;
+        width: 30%;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .button-container button{
+        transition: var(--transition);
+        cursor: pointer;
+    }
+
+    .button-container button:hover{
+        opacity: 0.7;
+    }
+
+    .box-2 h2{
+        font-size: 1.5rem
+    }
+
+    .box-2 p{
+        width: 53%;
+        font-size: 1rem;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .box-2 > article{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .box-2 > article img{
+        margin-left: -1.7rem;
+        padding-right: 5rem;
+    }
+
+    .features-box{
+        text-align: left;
+    }
+
+    .features-box div p{
+        width: 80%;
+        margin-left: 0;
+    }
+
+    .box-3 h2{
+        font-size: 1.5rem;
+    }
+
+    .box-3 p{
+        width: 50%;
+        margin-left: 25%;
+    }
+
+    .box-3 img{
+        width: 70%;
+    }
+
+    .box-4 h2{
+        font-size: 1.9rem;
+    }
+
+    .box-4 p{
+        font-size: 1rem;
+    }
+
+    .tool-box{
+        display: flex;
+        width: 80%;
+        margin-left: auto;
+        margin-right: auto;
+        gap: 1rem;
+        margin-top: 0;
+    }
+
+    .tool-box div img{
+        width: 10%;
+    }
+
+    .tool-box div p{
+        width: 100%;
+        font-size: 1rem;
+    }
+
+    .logo-box{
+        width: 80%;
+        flex-direction: row;
+        margin-top: 7rem;
+    }
+
+    .logo-box img:first-of-type{
+        margin-top: 0;
+    }
+
+    .logo-box img{
+        width: 15%;
+    }
+
+    .box-5{
+        margin-bottom: 10rem;
+    }
+
+    .box-5 h2{
+        font-size: 1.5rem;
+    }
+
+    .box-5 p{
+        width: 50%;
+        font-size: 1rem;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    footer{
+        display: flex;
+        flex-direction: row;
+    }
+
+    footer > img{
+        width: 5%;
+        margin-left: 7rem;
+    }
+
+    .links-box{
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        width: 20rem;
+    }
+
+    .links-box a{
+        line-height: 0.7;
+        transition: var(--transition);
+    }
+
+    .links-box a:hover{
+        color: var(--green-500)
+    }
+    
+    .contact-icons-box{
+        width: 10%;
+        margin-left: 23rem;
+        margin-right: 7rem;
+    }
+
+    .contact-icons-box img{
+        width: 1.1rem;
+        cursor: pointer;
+    }
+}
